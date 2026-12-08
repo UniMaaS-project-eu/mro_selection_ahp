@@ -1,0 +1,142 @@
+[
+    {
+        "i_d": 1,
+        "name": "MRO_Selection",
+        "kpi": 0,
+        "pid": 0,
+        "weight": 1.0,
+        "hb": 1,
+        "kpi_type": "attribute",
+        "criterion_id": null
+    },
+    {
+        "i_d": 2,
+        "name": "QoS",
+        "kpi": 0,
+        "pid": 1,
+        "weight": 0.3333333333333333,
+        "hb": 1,
+        "kpi_type": "attribute",
+        "criterion_id": null
+    },
+    {
+        "i_d": 3,
+        "name": "Social_Impact",
+        "kpi": 0,
+        "pid": 1,
+        "weight": 0.3333333333333333,
+        "hb": 1,
+        "kpi_type": "attribute",
+        "criterion_id": null
+    },
+    {
+        "i_d": 4,
+        "name": "Cost",
+        "kpi": 1,
+        "pid": 1,
+        "weight": 0.3333333333333333,
+        "hb": 0,
+        "kpi_type": "numeric",
+        "criterion_id": "C1"
+    },
+    {
+        "i_d": 5,
+        "name": "Productivity",
+        "kpi": 0,
+        "pid": 2,
+        "weight": 0.5,
+        "hb": 1,
+        "kpi_type": "attribute",
+        "criterion_id": null
+    },
+    {
+        "i_d": 6,
+        "name": "Robustness",
+        "kpi": 0,
+        "pid": 2,
+        "weight": 0.5,
+        "hb": 1,
+        "kpi_type": "attribute",
+        "criterion_id": null
+    },
+    {
+        "i_d": 7,
+        "name": "Sched_Workhours_Week",
+        "kpi": 1,
+        "pid": 5,
+        "weight": 0.3333333333333333,
+        "hb": 1,
+        "kpi_type": "numeric",
+        "criterion_id": "C2"
+    },
+    {
+        "i_d": 8,
+        "name": "Workhours_Bay_Week",
+        "kpi": 1,
+        "pid": 5,
+        "weight": 0.3333333333333333,
+        "hb": 1,
+        "kpi_type": "numeric",
+        "criterion_id": "C3"
+    },
+    {
+        "i_d": 9,
+        "name": "Workhours_Bay_Day",
+        "kpi": 1,
+        "pid": 5,
+        "weight": 0.3333333333333333,
+        "hb": 1,
+        "kpi_type": "numeric",
+        "criterion_id": "C4"
+    },
+    {
+        "i_d": 10,
+        "name": "AOG_Reserved_Bays",
+        "kpi": 1,
+        "pid": 6,
+        "weight": 0.5,
+        "hb": 1,
+        "kpi_type": "numeric",
+        "criterion_id": "C5"
+    },
+    {
+        "i_d": 11,
+        "name": "Sched_Bays",
+        "kpi": 1,
+        "pid": 6,
+        "weight": 0.5,
+        "hb": 1,
+        "kpi_type": "numeric",
+        "criterion_id": "C6"
+    },
+    {
+        "i_d": 12,
+        "name": "Hours_Shift",
+        "kpi": 1,
+        "pid": 3,
+        "weight": 0.5,
+        "hb": 0,
+        "kpi_type": "numeric",
+        "criterion_id": "C7"
+    },
+    {
+        "i_d": 13,
+        "name": "Technitians_Shift",
+        "kpi": 0,
+        "pid": 3,
+        "weight": 0.5,
+        "hb": 1,
+        "kpi_type": "attribute",
+        "criterion_id": null
+    },
+    {
+        "i_d": 14,
+        "name": "Technitians_Bay",
+        "kpi": 1,
+        "pid": 13,
+        "weight": 1.0,
+        "hb": 1,
+        "kpi_type": "numeric",
+        "criterion_id": "C8"
+    }
+]

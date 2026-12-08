@@ -1,0 +1,17 @@
+services:
+  mro-sel-api:
+    build: 
+      context : .
+      dockerfile: Dockerfile
+    container_name: mro-sel-api
+    ports:
+      - "8002:8000"
+    environment:
+      # DATA_URL: http://datafetch-api:8000/
+      AHP_URL: http://mro-sel-ahp:8080/
+    networks:
+      - shared
+networks:
+  shared:
+    external: true
+    name: mro-sel-net

@@ -1,0 +1,12 @@
+services:
+  ahp:
+    build: .
+    container_name: mro-sel-ahp
+    ports:
+      - "8889:8080"
+    networks:
+      - shared
+networks:
+  shared:
+    external: true
+    name: mro-sel-net
