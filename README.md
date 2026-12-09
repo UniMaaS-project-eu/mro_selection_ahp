@@ -1,12 +1,5 @@
 # MRO Selection API
 
-## Overview
-
-The MRO Selection API provides a REST interface for selecting Maintenance, Repair and Overhaul (MRO) alternatives based on user preferences and predefined selection criteria.
-
-The API integrates external data sources with an internal **Analytic Hierarchy Process (AHP)** decision-making engine to evaluate alternatives and identify suitable MRO options.
-
-The AHP engine is an internal service dependency and is not part of the public API interface.
 
 ## Installation
 
